@@ -1,0 +1,5 @@
+<ul class="refs">
+{% for p in site.data.publications %}
+  <li><span class="yr">{{ p.year }}</span><div>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}<b>{{ p.title }}</b>{% endif %}<br><span class="meta">{{ p.authors }}. {{ p.venue }}, {{ p.detail }}</span></div></li>
+{% endfor %}
+</ul>

@@ -1,0 +1,50 @@
+---
+layout: base
+title: "Woonggy Kim, Ph.D."
+permalink: /
+---
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>I build software for networks that have to be on&nbsp;time and trusted.</h1>
+      <p class="lead">I'm Woonggy (Peter) Kim, an embedded software engineer with a Ph.D. in Mechanical and Information Engineering. I started with EtherCAT and motion control, and now develop Ethernet security for vehicle controllers at Hyundai AutoEver.</p>
+      <p class="actions"><a class="btn" href="{{ '/assets/Woonggy_Kim_CV.pdf' | relative_url }}">Download CV (PDF)</a> <a href="mailto:woonggy@woonggy.kim">woonggy@woonggy.kim</a></p>
+    </div>
+    <img src="{{ '/assets/images/profile.jpg' | relative_url }}" width="280" height="280" alt="Portrait of Woonggy Kim">
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>Where I work in the stack</h2>
+  <p class="intro">Most of my problems cross more than one layer. This is what I have built at each.</p>
+  <dl class="stack">
+    {% for s in site.data.stack %}
+    <div><dt>{{ s.layer }}</dt><dd>{{ s.work }}</dd><dd class="tools">{{ s.tools }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section class="wrap block">
+  <h2>Selected work</h2>
+  <div class="work">
+    {% for w in site.data.work %}
+    <article>
+      <p class="when">{{ w.period }}</p>
+      <h3><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h3>
+      <p>{{ w.problem }}</p>
+      <p>{{ w.result }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>Experience</h2>
+  {% include experience.html %}
+  <p class="more"><a href="{{ '/cv/' | relative_url }}">Full CV</a> <a href="{{ '/publications/' | relative_url }}">Papers and patents</a></p>
+</section>
+
+<section class="wrap block name">
+  <h2>Saying my name</h2>
+  <p><b lang="ko">웅기</b> is written Woonggy and said <b>Woong-gi</b>: “oo” as in <i>moon</i>, “ng” as in <i>song</i>, then “gi” like <i>ghee</i>. Peter works too.</p>
+</section>

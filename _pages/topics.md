@@ -1,11 +1,10 @@
 ---
-title: "Research Topics"
+title: "Topics"
 permalink: /topics/
-description: "Core areas: EtherCAT, OPC UA, Automotive Embedded Security"
+description: "Work by Woonggy Kim on EtherCAT, OPC UA and automotive embedded security."
 ---
-
-Below are my primary research areas. Each topic page includes background, my contributions, and references.
-
-- **[EtherCAT](/topics/ethercat/)**
-- **[OPC Unified Architecture](/topics/opc-ua/)**
-- **[Automotive Embedded Security](/topics/automotive-embedded-security/)**
+<div class="topics">
+<p><a href="/topics/ethercat/">EtherCAT</a><br>Making drives on one network act at the same instant.</p>
+<p><a href="/topics/opc-ua/">OPC UA</a><br>Connecting legacy servers and PLCs to a common data model.</p>
+<p><a href="/topics/automotive-embedded-security/">Automotive embedded security</a><br>Protecting vehicle networks and controllers, and sensing passengers with UWB.</p>
+</div>

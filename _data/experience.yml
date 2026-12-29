@@ -1,0 +1,23 @@
+- role: Senior Engineer, Automotive Software Security Team
+  org: Hyundai AutoEver Corp.
+  place: Seoul, South Korea
+  period: "2020 – Present"
+  summary: Communication, security and platform software for vehicle controllers, on both application processors and microcontrollers.
+  items:
+    - MACsec/MKA protocol stacks in C for in-vehicle Ethernet, including an OPEN Alliance TC17-compatible MKA stack for AUTOSAR microcontrollers with interoperability testing.
+    - Secure Boot, TEE-based security functions, Android JNI layers and QNX-based PKCS#11 secure storage.
+    - Backend and REST APIs for threat analysis (TARA) and reporting under UN ECE R155.
+    - UWB-based passenger detection with over 90% detection accuracy in vehicle tests, and positioning terminal firmware that cut tag power use by 6–12%.
+- role: Team Leader, Firmware Development Team
+  org: AU Inc.
+  place: Gunpo, South Korea
+  period: "2020"
+  items:
+    - Led firmware engineering for 60/79 GHz radar signal processing, and ported deep learning-based algorithms to C for real-time use.
+- role: Research Assistant, System Software Laboratory
+  org: University of Seoul
+  place: Seoul, South Korea
+  period: "2013 – 2020"
+  items:
+    - EtherCAT clock synchronization, OPC UA integration and motion control on real-time Linux (Xenomai, RTAI).
+    - Motion kernel and real-time Ethernet stack for a precision transfer system.

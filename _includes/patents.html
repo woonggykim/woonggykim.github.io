@@ -1,0 +1,5 @@
+<ul class="refs">
+{% for p in site.data.patents %}
+  <li><span class="yr">{{ p.year }}</span><div><a href="{{ p.url }}">{{ p.title }}</a><br><span class="meta">{{ p.inventors }}. <span class="nw">{{ p.number }}</span></span></div></li>
+{% endfor %}
+</ul>

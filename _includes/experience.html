@@ -1,0 +1,11 @@
+{% for j in site.data.experience %}
+<section class="job">
+  <p class="when">{{ j.period }}</p>
+  <div>
+    <h3>{{ j.role }}</h3>
+    <p class="meta"><b>{{ j.org }}</b> · {{ j.place }}</p>
+    {% if include.full %}{% if j.summary %}<p>{{ j.summary }}</p>{% endif %}
+    <ul>{% for i in j.items %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</section>
+{% endfor %}

@@ -1,0 +1,20 @@
+- title: EtherCAT clock synchronization
+  period: "2012 – 2020"
+  problem: Drives on one network have to act at the same instant, but every device runs on its own clock.
+  result: Measured how time-base choice changes synchronization on a Xenomai and IgH master platform, then improved propagation-delay measurement. First-author journal paper and a granted patent.
+  url: /topics/ethercat/
+- title: Standalone OPC UA wrapper
+  period: "2014 – 2018"
+  problem: Legacy OPC Classic servers are tied to Windows and cannot talk to modern OPC UA clients.
+  result: Built a gateway that runs on an embedded ARM Linux board and leaves the old servers unchanged. Published in IEEE Access.
+  url: /topics/opc-ua/
+- title: Vehicle Ethernet security
+  period: "2025 – Present"
+  problem: Controllers need to trust each other before they exchange protected traffic.
+  result: Develop MACsec/MKA stacks in C, first on application processors and now as AUTOSAR software for microcontrollers.
+  url: /topics/automotive-embedded-security/
+- title: Passenger detection with UWB
+  period: "2021"
+  problem: Detecting people left in a car usually needs an extra sensor.
+  result: Used the channel response of existing UWB hardware and a neural network. Over 90% detection accuracy in vehicle tests, and a granted patent as first inventor.
+  url: /topics/automotive-embedded-security/#passenger-detection-with-uwb

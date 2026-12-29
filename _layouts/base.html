@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17365d">
+  {% seo %}
+  <link rel="preload" href="{{ '/assets/fonts/pretendard-91.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317365d'/%3E%3Cpath d='M4 16h24' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='9' cy='16' r='3' fill='%23fff'/%3E%3Ccircle cx='23' cy='16' r='3' fill='%23fff'/%3E%3C/svg%3E">
+  {% if jekyll.environment == 'production' and site.google_analytics %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ site.google_analytics }}');</script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">Woonggy Kim</a>
+      <nav aria-label="Main">
+        <a href="{{ '/topics/' | relative_url }}"{% if page.url contains '/topics/' %} aria-current="page"{% endif %}>Topics</a>
+        <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+        <a href="{{ '/cv/' | relative_url }}"{% if page.url == '/cv/' %} aria-current="page"{% endif %}>CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer>
+    <div class="wrap">
+      <p>© {{ site.time | date: '%Y' }} Woonggy Kim</p>
+      <p><a href="mailto:woonggy@woonggy.kim">Email</a> <a href="https://www.linkedin.com/in/woonggykim">LinkedIn</a> <a href="https://scholar.google.com/citations?user=iHHuLeYAAAAJ">Google Scholar</a></p>
+    </div>
+  </footer>
+</body>
+</html>

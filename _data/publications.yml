@@ -1,0 +1,26 @@
+- type: Journal
+  authors: W. Kim and M. Sung
+  title: Standalone OPC UA Wrapper for Industrial Monitoring and Control Systems
+  venue: IEEE Access
+  detail: "Vol. 6, pp. 36557–36570"
+  year: 2018
+  url: https://doi.org/10.1109/ACCESS.2018.2852792
+- type: Conference poster
+  authors: W. Kim and M. Sung
+  title: OPC-UA Communication Framework for PLC-based Industrial IoT Applications
+  venue: IEEE/ACM IoTDI
+  detail: "pp. 327–328 (poster abstract)"
+  year: 2017
+- type: Conference
+  authors: W. Kim and M. Sung
+  title: Scalable Motion Control System Using EtherCAT-based Shared Variables
+  venue: IEEE ETFA
+  detail: "4 pages"
+  year: 2015
+- type: Journal
+  authors: W. Kim and M. Sung
+  title: Evaluation of EtherCAT Clock Synchronization in Distributed Control Systems
+  venue: Trans. Korean Soc. Mech. Eng. A
+  detail: "Vol. 38, No. 7, pp. 785–797"
+  year: 2014
+  url: https://doi.org/10.3795/KSME-A.2014.38.7.785

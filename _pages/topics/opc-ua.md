@@ -1,51 +1,33 @@
 ---
-title: "OPC Unified Architecture"
+title: "OPC UA integration"
 permalink: /topics/opc-ua/
-categories: [research, industrial-automation]
-tags: [opc-ua, interoperability, plcs, iiot]
+description: "A standalone OPC UA wrapper for legacy OPC Classic servers and an OPC UA framework for IEC 61131-3 PLCs."
+lead: "Factories keep machines for decades. I worked on giving old servers and PLCs a modern, vendor-neutral interface without replacing them."
+parent: { title: Topics, url: /topics/ }
 ---
+## Background
 
-## Overview
+OPC UA (IEC 62541) is an open standard for exchanging data between PLCs, HMIs and higher-level systems. Its predecessor, OPC Classic, depends on Windows and DCOM, which makes older installations hard to connect.
 
-**OPC Unified Architecture (OPC UA)** is an open, platform-independent standard for secure, reliable, and vendor-neutral industrial communication. Defined by the OPC Foundation and IEC 62541, it enables data exchange between diverse automation systems—such as PLCs, HMIs, SCADA, and MES—regardless of the manufacturer or operating system.
+## Standalone wrapper for legacy servers
 
-Compared to its predecessor, OPC Classic, OPC UA offers:
+I built a wrapper that lets OPC UA clients read data from OPC Classic servers, with no change to the existing system.
 
-- Cross-platform compatibility without dependence on Windows/DCOM
-- Rich information modeling for representing complex device data
-- Built-in security with encryption, authentication, and auditing
-- Firewall-friendly design for easier remote access
+- Runs without Windows by using a Java-based DCOM runtime, so it fits on a low-cost embedded board.
+- Updates data on events, which shortens the delay compared with periodic sampling.
+- Translates the Classic tree into the UA object model.
+- Tested with the motion control system of an industrial robot, where it added 18–39% latency.
 
-As a core technology for Industry 4.0 and Industrial IoT (IIoT), OPC UA serves as the backbone for connecting machines, systems, and enterprise applications in a unified, secure, and scalable way.
+## OPC UA inside the PLC
 
-## My Research & Contributions
+I extended the open-source projects Beremiz and OpenOpcUa to support the PLCopen OPC UA specification.
 
-### Standalone OPC UA Wrapper for Legacy Integration
+- Server functions publish IEC 61131-3 variables and methods as a standard information model.
+- Client function blocks let a PLC read, write and call methods on other servers.
+- Real-time control and OPC UA communication run in separate threads, so communication does not disturb the control loop.
+- On a 3-axis Cartesian robot, synchronous reads took 9–14 ms, at up to 66 reads per second.
 
-I designed and implemented a standalone OPC UA wrapper that allows modern OPC UA clients to access data from legacy OPC Classic servers without modifying existing systems.
+## References
 
-**Technical innovations:**
-
-- Platform independence via Java-based DCOM runtime, enabling low-cost, non-Windows embedded deployments.
-- Event-driven update mechanism that significantly reduces data update delays compared to standard sampling methods.
-- Robust namespace translation from Classic’s tree structure to UA’s hierarchical object model.
-- Validated in real-world conditions using a motion control system for an industrial robot, achieving minimal latency overhead (18–39%) and high tracking accuracy.
-- Systematic performance tuning covering JVM garbage collection, read batch sizing, and subscription intervals for optimal throughput and responsiveness under heavy load.
-
-### PLCopen OPC UA Framework for Industrial IoT
-
-I developed and evaluated a PLCopen OPC UA software component for PLC-based industrial control systems, extending open-source PLC platforms (Beremiz and OpenOpcUa) to fully support the PLCopen OPC UA specification.
-
-**Technical innovations:**
-
-- Implemented OPC UA server functions to expose IEC 61131-3 PLC variables and methods as a standardized information model.
-- Developed OPC UA client function blocks (FBs) for PLCs to connect to external UA servers, perform synchronous/asynchronous reads/writes, and call remote methods.
-- Designed a dual-thread execution model to separate real-time PLC tasks from non-real-time UA communication, preserving control loop performance.
-- Performance validation using a 3-axis Cartesian robot system, achieving stable latency (9–14 ms) and up to 66 reads/sec throughput for synchronous read operations.
-
-## Selected Work
-
-- **Paper:** *OPC-UA Communication Framework for PLC-based Industrial IoT Applications*, **IEEE IoTDI**, 2017.  
-- **Paper:** *Standalone OPC UA Wrapper for Industrial Monitoring and Control Systems*, **IEEE Access**, 2018.  
-
-[← Back to Topics](/topics/)
+- [Standalone OPC UA Wrapper for Industrial Monitoring and Control Systems](https://doi.org/10.1109/ACCESS.2018.2852792), IEEE Access, 2018
+- OPC-UA Communication Framework for PLC-based Industrial IoT Applications, IEEE/ACM IoTDI, 2017 (poster abstract)

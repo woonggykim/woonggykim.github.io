@@ -1,0 +1,16 @@
+# 홈의 "Where I work in the stack". 위에서 아래로 응용 → 선로.
+- layer: Services
+  work: UN R155 threat analysis backend, OPC UA gateways
+  tools: Spring Boot, OPC UA, Python
+- layer: Protocols
+  work: Vehicle key agreement, PLC data exchange
+  tools: MKA, OPEN Alliance TC17, OPC UA, IEC 61131-3
+- layer: Platform security
+  work: Trusted boot, isolated execution, key storage
+  tools: Secure Boot, TEE, PKCS#11
+- layer: Operating system
+  work: Real-time kernels, controller platforms
+  tools: Linux, Xenomai, RTAI, QNX, AUTOSAR
+- layer: Wire
+  work: Clock synchronization, frame protection
+  tools: EtherCAT, MACsec
